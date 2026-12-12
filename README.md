@@ -129,7 +129,7 @@ This project is provided for educational and demonstration purposes. You may ada
 
 ---
 
-![ESP32 Wi-Fi RGB LED Controller - Rajan Robotics](images/ESP32_WiFi_RGB_LED_Controller.png)
+![ESP32 Wi-Fi RGB LED Controller - Rajan Robotics](ESP32_WiFi_RGB_LED_Controller.png)
 
 ---
 
